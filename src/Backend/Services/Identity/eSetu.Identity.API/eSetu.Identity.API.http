@@ -1,0 +1,6 @@
+@eSetu.Identity.API_HostAddress = http://localhost:5012
+
+GET {{eSetu.Identity.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

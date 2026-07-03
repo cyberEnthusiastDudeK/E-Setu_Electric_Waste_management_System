@@ -1,0 +1,6 @@
+@eSetu.Payment.API_HostAddress = http://localhost:5223
+
+GET {{eSetu.Payment.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

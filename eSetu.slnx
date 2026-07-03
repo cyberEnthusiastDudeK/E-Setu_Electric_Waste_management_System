@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/Backend/" />
+  <Folder Name="/src/Backend/Services/" />
+  <Folder Name="/src/Backend/Services/Analytics/">
+    <Project Path="src/Backend/Services/Analytics/eSetu.Analytics.API/eSetu.Analytics.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Services/Compliance/">
+    <Project Path="src/Backend/Services/Compliance/eSetu.Compliance.API/eSetu.Compliance.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Services/Identity/">
+    <Project Path="src/Backend/Services/Identity/eSetu.Identity.API/eSetu.Identity.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Services/Listing/">
+    <Project Path="src/Backend/Services/Listing/eSetu.Listing.API/eSetu.Listing.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Services/Payment/">
+    <Project Path="src/Backend/Services/Payment/eSetu.Payment.API/eSetu.Payment.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Services/Tracking/">
+    <Project Path="src/Backend/Services/Tracking/eSetu.Tracking.API/eSetu.Tracking.API.csproj" />
+  </Folder>
+  <Folder Name="/src/Backend/Shared/">
+    <Project Path="src/Backend/Shared/eSetu.BuildingBlocks/eSetu.BuildingBlocks.csproj" />
+  </Folder>
+</Solution>
